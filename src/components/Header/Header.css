@@ -1,0 +1,164 @@
+.header {
+  width: 100%;
+  background: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header-wrapper {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.user-profile-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 24px;
+  border: 1.5px solid #333333;
+  background-color: transparent;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 500;
+  color: #333333;
+  transition: background-color 0.25s ease, border-color 0.25s ease,
+    box-shadow 0.25s ease, transform 0.25s ease;
+  font-family: inherit;
+  white-space: nowrap;
+}
+
+.user-profile-btn span {
+  font-family: "Noto Sans Hebrew", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 136%;
+  letter-spacing: 0%;
+}
+
+.user-profile-btn:hover {
+  background-color: #f8f8f8;
+  border-color: #1a1a1a;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(116, 107, 191, 0.25);
+}
+
+.user-profile-btn:hover .profile-icon {
+  transform: scale(1.08);
+}
+
+.profile-icon {
+  width: 18px;
+  height: 18px;
+  color: #333333;
+  flex-shrink: 0;
+  transition: transform 0.25s ease;
+}
+
+.join-btn {
+  font-family: "Noto Sans Hebrew", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 136%;
+  letter-spacing: 0%;
+
+  padding: 11px 26px;
+  background-color: #746bbf;
+  color: white;
+  border: none;
+  border-radius: 28px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  white-space: nowrap;
+}
+
+.join-btn:hover {
+  background-color: #6a4a8f;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  height: 60px;
+  width: auto;
+  object-fit: contain;
+}
+
+/* BURGER BUTTON */
+.burger-btn {
+  width: 40px;
+  height: 40px;
+  border: none;
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.burger-btn span {
+  display: block;
+  height: 2px;
+  width: 22px;
+  background-color: #333;
+  border-radius: 2px;
+}
+
+.desktop-only {
+  display: flex;
+}
+
+.mobile-only {
+  display: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  /* Hide desktop buttons */
+  .desktop-only {
+    display: none;
+  }
+
+  .mobile-only {
+    display: flex;
+  }
+
+  .header-container {
+    justify-content: center;
+    position: relative;
+  }
+
+  .header-left {
+    position: absolute;
+    left: 16px;
+  }
+
+  .header-right {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}

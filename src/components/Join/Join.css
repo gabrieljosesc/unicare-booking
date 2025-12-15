@@ -1,0 +1,307 @@
+.join {
+  padding: 40px 20px;
+  background: #ffffff;
+}
+
+.join-panel {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.join-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.join-header h2 {
+  font-family: "Noto Sans Hebrew", sans-serif;
+  font-weight: 700;
+  font-size: 32px;
+  color: #383172;
+}
+
+.join-main {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+.join-benefits {
+  display: grid;
+  grid-template-columns: 0.8fr 1.1fr;
+  column-gap: 40px;
+}
+
+.join-benefits-top {
+  grid-column: 1 / 2;
+  text-align: center;
+  font-family: "Noto Sans Hebrew", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  color: #6159a4;
+  margin-bottom: 24px;
+}
+
+.join-benefits-list {
+  grid-column: 1 / 2;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.join-benefits-align {
+  grid-column: 1 / -1;
+  display: contents;
+}
+
+.join-benefits-bottom {
+  grid-column: 1 / 2;
+  display: flex;
+  justify-content: center;
+  margin-top: 8px;
+}
+
+.benefit-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  background: #dcf3f9;
+  border-radius: 18px;
+  padding: 18px 20px;
+}
+
+.benefit-card img {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+}
+
+.benefit-card h4 {
+  font-family: "Noto Sans Hebrew", sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  color: #1f1f1f;
+  margin-bottom: 6px;
+}
+
+.benefit-card p {
+  font-family: "Noto Sans Hebrew", sans-serif;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #4a4a4a;
+}
+
+.join-cta {
+  margin-top: 28px;
+  align-self: center;
+  background: #746bbf;
+  color: #ffffff;
+  border: none;
+  padding: 14px 30px;
+  font-size: 16px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-family: "Noto Sans Hebrew", sans-serif;
+}
+
+.join-cta:hover {
+  opacity: 0.9;
+}
+
+.join-image-wrapper {
+  grid-column: 2 / 3;
+}
+
+.join-image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 28px;
+}
+
+/* CLINIC JOIN SECTION */
+
+.join-clinic {
+  padding: 40px 20px;
+}
+
+.join-clinic-panel {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 35% 65%;
+  gap: 40px;
+}
+
+.join-clinic-images {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  gap: 20px;
+}
+
+.clinic-img-top {
+  border-top-left-radius: 32px;
+  border-top-right-radius: 32px;
+  border-bottom-left-radius: 32px;
+}
+
+.clinic-img-bottom {
+  border-bottom-left-radius: 32px;
+  border-top-left-radius: 32px;
+  border-bottom-right-radius: 32px;
+}
+
+.join-clinic-images img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.join-clinic-content {
+  background: linear-gradient(135deg, #6f6bc5 0%, #7a79cc 50%, #8a8bd6 100%);
+  padding: 48px;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.join-clinic-content h3 {
+  font-family: "Noto Sans Hebrew", sans-serif;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 1.3;
+  margin-bottom: 32px;
+}
+
+.join-clinic-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.join-clinic-list li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 16px;
+}
+
+.join-clinic-list img {
+  width: 24px;
+  height: 24px;
+}
+
+.join-clinic-cta {
+  align-self: flex-start;
+  background: #ffffff;
+  color: #746bbf;
+  border: none;
+  padding: 14px 28px;
+  font-size: 16px;
+  font-weight: 700;
+  border-radius: 30px;
+  cursor: pointer;
+
+  transition: transform 0.2s ease, box-shadow 0.25s ease,
+    background-color 0.25s ease;
+}
+
+.join-clinic-cta:hover {
+  background-color: #ffffff; /* stays white */
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(116, 107, 191, 0.35),
+    0 0 0 2px rgba(255, 255, 255, 0.6); /* soft halo */
+}
+
+.join-clinic-image-wrapper {
+  position: relative;
+  border-bottom-right-radius: 32px;
+  border-top-right-radius: 32px;
+  overflow: hidden;
+}
+
+.join-clinic-bg-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.join-clinic-overlay {
+  position: absolute;
+  inset: 0;
+  padding: 56px 48px;
+  color: #ffffff;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.join-clinic-overlay h3 {
+  font-family: "Noto Sans Hebrew", sans-serif;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 1.3;
+  margin-bottom: 32px;
+  max-width: 460px;
+}
+
+.join-clinic-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.join-clinic-list li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 16px;
+}
+
+.join-clinic-list img {
+  width: 24px;
+  height: 24px;
+}
+
+.join-clinic-cta {
+  align-self: flex-start;
+  background: #ffffff;
+  color: #746bbf;
+  border: none;
+  padding: 14px 28px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+@media (max-width: 992px) {
+  .join-clinic-panel {
+    grid-template-columns: 1fr;
+  }
+
+  .join-clinic-content {
+    padding: 32px;
+  }
+
+  .join-clinic-cta {
+    align-self: center;
+  }
+}
+
+@media (max-width: 992px) {
+  .join-main {
+    grid-template-columns: 1fr;
+  }
+
+  .join-image-wrapper {
+    order: -1;
+  }
+}
