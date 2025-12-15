@@ -8,7 +8,7 @@ import Join from "./components/Join/Join";
 import Footer from "./components/Footer/Footer";
 import FloatingAssistant from "./components/FloatingAssistant/FloatingAssistant";
 
-function App() {
+const App: React.FC = () => {
   return (
     <div className="App">
       <Header logoUrl={unicareLogo} />
@@ -21,6 +21,6 @@ function App() {
       <FloatingAssistant />
     </div>
   );
-}
+};
 
 export default App;
